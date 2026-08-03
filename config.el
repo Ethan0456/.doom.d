@@ -254,6 +254,10 @@
   (load-theme doom-theme t)
   (message "Switched theme to %s" doom-theme))
 
+(map! :leader
+      :desc "Toggle theme"
+      "t t" #'toggle-theme)
+
 ;; Optional Treemacs config
 ;; (after! treemacs
 ;;   (setq treemacs-width 30)
